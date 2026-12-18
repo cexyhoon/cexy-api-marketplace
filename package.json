@@ -1,0 +1,26 @@
+{
+  "name": "cexy-api-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @tessa/api --filter @tessa/web dev",
+    "dev:api": "pnpm --filter @tessa/api dev",
+    "dev:web": "pnpm --filter @tessa/web dev",
+    "dev:worker": "pnpm --filter @tessa/worker dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "db:generate": "pnpm --filter @tessa/database db:generate",
+    "db:migrate": "pnpm --filter @tessa/database db:migrate",
+    "db:studio": "pnpm --filter @tessa/database db:studio",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "tsx": "latest",
+    "@types/node": "latest"
+  }
+}

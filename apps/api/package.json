@@ -1,0 +1,27 @@
+{
+  "name": "@tessa/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/server.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tessa/database": "workspace:*",
+    "@fastify/cors": "latest",
+    "@fastify/helmet": "latest",
+    "dotenv": "latest",
+    "fastify": "latest",
+    "pg": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest",
+    "tsx": "latest"
+  }
+}
